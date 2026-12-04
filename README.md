@@ -1,424 +1,63 @@
-<div align="center">
-
-
-# 👋 Hey, I'm Priyanshu Shroti
-
-### Full-Stack Developer · Automation Engineer · Systems Builder
-
-<a href="https://github.com/priyanshu-shroti01">
-  <img src="https://img.shields.io/badge/GitHub-priyanshu--shroti01-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/priyanshu-shroti">
-  <img src="https://img.shields.io/badge/LinkedIn-Priyanshu%20Shroti-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="mailto:priyanshushroti@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-00C7B7?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00C7B7&center=true&vCenter=true&width=850&lines=Building+a+%E2%82%B90+local+AI+video+studio;Building+production-grade+web+applications;Automating+real-world+business+workflows;Engineering+reliable+backend+systems;React+%E2%80%A2+Node.js+%E2%80%A2+Laravel+%E2%80%A2+Docker+%E2%80%A2+Linux" alt="Typing animation" />
-
-</div>
-
----
-
-## 🧭 About Me
-
-I'm a **full-stack, solutions-focused developer** who enjoys turning messy real-world problems into reliable software.
-
-My work spans **SaaS platforms, automation systems, API integrations, hosting infrastructure, WHMCS modules, WordPress/WooCommerce tooling, and backend workflows**.
-
-I care about more than getting code to run — I focus on **deployment, maintainability, automation, operational reliability, and the actual business problem being solved**.
-
-```text
-┌─────────────────────────────────────────────────────────────────────┐
-│  BUILD                    AUTOMATE                  OPERATE         │
-│                                                                     │
-│  React / TypeScript       Webhooks                  Linux / VPS     │
-│  Node.js / Express        Cron workflows            Docker          │
-│  Laravel / PHP            WhatsApp / Telegram       NGINX           │
-│  MongoDB / MySQL          API orchestration         WHMCS           │
-└─────────────────────────────────────────────────────────────────────┘
-```
-
-### ⚡ What I Do
-
-- 🧩 Build **full-stack applications** from frontend to backend and deployment
-- ⚙️ Design **automation-heavy workflows** using APIs, webhooks and scheduled jobs
-- 🖥️ Work with **Linux, VPS, DNS, NGINX, Docker, PM2 and hosting infrastructure**
-- 🔌 Develop **REST APIs, integrations, payment workflows and notification systems**
-- 🧰 Build custom **WHMCS and WordPress/WooCommerce tooling**
-- 🚀 Ship practical software for real users, clients and business operations
-
----
-
-## 📊 By the Numbers
-
-<div align="center">
-
-| 🌍 Clients Served | 💰 Hosting / Dev Revenue | 🔑 Licensing Customers | 🛠️ Core Domains |
-|:---:|:---:|:---:|:---:|
-| **800+** | **₹2L+** | **70+** | **Web · SaaS · Automation** |
-
-</div>
-
-> From hosting infrastructure and billing automation to client-facing applications, I enjoy building systems where software directly improves an operational workflow.
-
----
-
-## 🧠 Engineering Stack
-
-### Frontend
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,vite&theme=dark" />
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Priyanshu Shroti: founder of Shroti Host and full-stack engineer, building the hosting business, its software and the AI team that operates it">
 </p>
 
-**React · TypeScript · JavaScript · Tailwind CSS · Bootstrap · Vite · Responsive UI**
+I founded **[Shroti Host](https://shrotihost.in)**, a web hosting and domains company in India, and I build the software it runs on: the billing portal and its payment gateways, the license server behind the WHMCS modules we sell, and a team of AI employees that handles support, sales and day-to-day operations. I approve only the decisions that need a person.
 
-### Backend & APIs
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,php,laravel&theme=dark" />
-</p>
+I'm also open to **full-time full-stack, backend and applied-AI engineering roles**, and to freelance projects.
 
-**Node.js · Express · Laravel · PHP · REST APIs · Authentication · Validation · Webhooks · Cron**
-
-### Data
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
-</p>
-
-**MongoDB · MongoDB Atlas · MySQL**
-
-### Infrastructure & Tooling
-<p>
-<img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,bash,postman,npm,vscode&theme=dark" />
-</p>
-
-**Docker · Linux · VPS · NGINX · Apache · DNS · PM2 · Git · GitHub · Postman**
-
-### AI & Media
-
-`Remotion` `FFmpeg` `Ollama (local LLM)` `Kokoro TTS` `Python` `Apple Vision OCR`
-
-### Platforms & Integrations
-
-`WHMCS` `WordPress` `WooCommerce` `WhatsApp APIs` `Telegram Bots` `Payment Integrations`
+I like the part of the job that starts after the code runs: deploys that check themselves and roll back cleanly, tools that refuse the wrong action instead of trusting someone to notice, and fixing the slow page a customer complained about at its real cause.
 
 ---
 
-# 🚀 Selected Work
+### What I work on
 
-## 🎬 Video Studio
+<p align="center"><img src="./assets/pipeline.svg" width="100%" alt="Pipeline: a customer writes, an AI employee works it with real tools, checks run, the founder approves only money, bulk messages, deletions and security, then the result is verified"></p>
 
-> **Featured · Python · TypeScript · Remotion · FFmpeg · Local AI**
+- **AI employees that run a real company.** A console where AI employees in support, sales, marketing, finance and infrastructure work tickets, WhatsApp and email with real tools: WHMCS billing, hosting diagnostics, DNS and SSL checks. Anything that touches money, bulk messages, deletions, security or spending waits for my approval on WhatsApp. Big plans first go through a review where a prosecutor, a defence and jurors argue over them. Tools run from a fixed catalogue, never free-text commands, and every action is audited.
+- **Hosting operations.** A WHMCS client area with its own theme, plan and upgrade paths, provisioning, AutoSSL and DNS troubleshooting, and performance work, such as finding a registrar module that made every page wait ten seconds.
+- **Payments.** UPI QR payments confirmed automatically, and crypto payments verified on chain before they are credited.
+- **Licensing.** A license server with signed entitlements, activation and reissue from the client area, and signed module updates.
 
-**₹0 per video. No subscription, no API keys, no LLM account. The AI runs on your Mac.**
+### Things I've built
 
-<a href="https://github.com/priyanshu-shroti01/video-studio">
-  <img src="https://raw.githubusercontent.com/priyanshu-shroti01/video-studio/main/docs/images/self-launch-opening.gif" width="220" align="right" alt="Video Studio's launch film, made with Video Studio" />
-</a>
+| Project | What it is | Stack |
+|---|---|---|
+| **[Video Studio](https://github.com/priyanshu-shroti01/video-studio)** | A ₹0 AI video studio on your Mac: a product brief becomes a branded, narrated, fact-checked Short or Reel with real product footage, and a person approves it before anything is published. No subscription, no API keys. Its own launch film was made with it. | Python, TypeScript, Remotion, FFmpeg, Ollama |
+| **[Voice Agent](https://github.com/priyanshu-shroti01/voice-agent)** | A local-first, open-source platform for building, testing and running AI voice agents on your own Mac. | Ollama, whisper.cpp, Piper, WebRTC |
+| **[WHMCS modules](https://shrotihost.in/store)** | WhatsApp Manager, Smart Gateway Fees and Allocator, UPI QR Auto-Confirm, Crypto Pay and Social Proof Premium. Sold on shrotihost.in, with releases published under [@shrotihost](https://github.com/shrotihost). | PHP, WHMCS |
+| **[shrotihost.in](https://shrotihost.in)** | The company site: hosting plans, domain search, the module store, and a support assistant that answers only from a checked knowledge base. | Next.js, TypeScript, Tailwind CSS |
+| **[cPanel ownership and permissions repair](https://github.com/priyanshu-shroti01/cpanel-repair-file-ownership-permissions)** | Repairs broken file ownership and permissions on cPanel accounts, the usual cause of 403 and 500 errors after a migration or restore. | Bash, Linux, cPanel |
 
-A local AI video studio that turns a product brief into a branded, narrated, animated and fact-checked marketing
-video for Shorts, Reels and YouTube. Its own launch film was made with it.
+### A day at the desk
 
-**Highlights**
+<p align="center"><img src="./assets/desk.svg" width="100%" alt="Cartoon of a developer at a desk: the smoke gate fails, then passes, and they celebrate with chai beside a blinking server and a WhatsApp approval on the phone"></p>
 
-- Three distinct ideas per brief, built from designed scene templates and newly generated components
-- Every price and claim checked against the brand's own website
-- Real product screen recordings, local voice, captions in current short-form styles, 60 fps and 4K
-- QA on the finished file (sync, loudness, OCR of prices and URLs), and a person approves before anything is published
-- A web Studio with a guided "Create a video" wizard; installs with two Terminal commands
+### Tools I use
 
-`Python` `TypeScript` `React` `Remotion` `FFmpeg` `Ollama` `Kokoro TTS`
+<p align="center"><img src="./assets/stack.svg" width="100%" alt="Tools: TypeScript, React, Next.js, Node.js, PHP, Laravel, Python, Tailwind CSS; SQLite, MySQL, MariaDB, PostgreSQL; Linux, Docker, Apache, NGINX, Cloudflare, cPanel and WHM, systemd, GitHub Actions; WHMCS, WordPress, WooCommerce, WhatsApp and payment gateways; agent tooling, Ollama, whisper.cpp, Remotion, FFmpeg, Playwright"></p>
 
-🔗 **Repository:** https://github.com/priyanshu-shroti01/video-studio  
-📦 **Release:** [v0.5.0](https://github.com/priyanshu-shroti01/video-studio/releases/tag/v0.5.0) · ▶️ **[Launch film on LinkedIn](https://lnkd.in/p/gTd-psxr)**
-
-<br clear="right"/>
-
----
-
-## 🛠️ cPanel File Ownership & Permissions Repair
-
-> **Active Project · Linux · Bash · cPanel · Server Administration**
-
-A hosting-admin utility focused on repairing broken file ownership and permission configurations on cPanel accounts.
-
-Designed around a common operational problem: sites becoming inaccessible or returning **403/500 errors** after migrations, restores or incorrect deployments.
-
-**Focus:** deterministic repair workflows · ownership normalization · permission management · hosting operations
-
-🔗 **Repository:**  
-https://github.com/priyanshu-shroti01/cpanel-repair-file-ownership-permissions
-
----
-
-## 🗂️ TaskFlow
-
-> **Full-Stack SaaS-style Team Task Manager**
-
-A production-oriented task management application built as an end-to-end product simulation.
-
-**Highlights**
-
-- JWT authentication
-- Role-based access control
-- Project management
-- Task tracking
-- React frontend
-- Node.js / Express backend
-- MongoDB persistence
-
-`React` `Node.js` `Express` `MongoDB` `JWT` `Tailwind CSS`
-
-🔗 https://github.com/priyanshu-shroti01/TaskFlow
-
----
-
-## 💼 Developer Portfolio
-
-> **React · TypeScript · Vite · Tailwind · Framer Motion**
-
-A modern personal portfolio focused on presenting engineering work, projects and capabilities through an animated React interface.
-
-🔗 https://github.com/priyanshu-shroti01/portfolio
-
----
-
-## 🧩 WHMCS Automation Suite
-
-Custom WHMCS modules built around hosting-business workflows.
-
-| Module | Purpose |
-|---|---|
-| 💳 Gateway Fees Allocator | Payment gateway fee allocation |
-| 💬 WhatsApp Notifications | Order & renewal notifications |
-| 👥 Social Proof | Social-proof widgets |
-| ⏰ Upcoming Expiry | Expiration alerts |
-
-**Technologies:** `PHP` `WHMCS` `APIs` `Automation`
-
-Repositories:
-
-- https://github.com/priyanshu-shroti01/whmcs-gateway-fees-allocator
-- https://github.com/priyanshu-shroti01/whmcs-whatsapp-notification-module
-- https://github.com/priyanshu-shroti01/whmcs_socialproof
-- https://github.com/priyanshu-shroti01/whmcs-upcoming-expiry-notification
-
----
-
-## 📲 WordPress WhatsApp Notification Plugin
-
-Event-driven notification tooling built around **WordPress/WooCommerce hooks**.
-
-Automates WhatsApp API notifications based on order and user events while providing an admin configuration interface and error handling.
-
-`WordPress` `WooCommerce` `PHP` `WhatsApp API`
-
-🔗 https://github.com/priyanshu-shroti01/wordpress-whatsapp-notification
-
----
-
-## 🖥️ ShrotiHost — Hosting Automation
-
-A real-world hosting operation spanning **reseller hosting and VPS environments**, serving hundreds of clients.
-
-The platform combines:
-
-- Hosting operations
-- DNS management
-- WHMCS workflows
-- Payment integrations
-- Client automation
-- Custom modules
-- Infrastructure management
-
-**Reported impact:** `450+ hosting clients` · `₹2L+ revenue`
-
----
-
-## 🔐 CodeMarket & Licensing Systems
-
-Automation-driven digital licensing and delivery systems.
-
-### CodeMarket
-
-A licensing platform serving **70+ customers**, with API-based activation and verification plus centralized proxy-based license routing.
-
-### Licensing System
-
-A Laravel-based engine for:
-
-`Activation → Validation → Expiration → Revocation`
-
-Supported by REST APIs, cron automation and webhooks.
-
-`Laravel` `MySQL` `REST APIs` `Webhooks` `Cron`
-
----
-
-# 🏗️ How I Think About Systems
-
-```mermaid
-flowchart LR
-    A[Business Problem] --> B[System Design]
-    B --> C[Application]
-    C --> D[API & Integrations]
-    D --> E[Automation]
-    E --> F[Infrastructure]
-    F --> G[Monitoring & Reliability]
-    G --> H[Real-World Outcome]
-```
-
-I like working across the entire chain:
-
-**Problem → Architecture → Code → Integration → Deployment → Automation → Operations**
-
-That perspective is especially useful for products where the application and infrastructure cannot be treated as separate concerns.
-
----
-
-# 🔬 Current Focus
-
-```yaml
-role: Full-Stack Developer
-
-building:
-  - Video Studio, a ₹0 local AI video studio
-  - cPanel file ownership & permission repair tooling
-  - automation-heavy backend workflows
-  - practical SaaS and web applications
-
-deepening:
-  - React / TypeScript
-  - Node.js / backend architecture
-  - system design
-  - DevOps
-
-experienced_with:
-  - WHMCS
-  - WordPress / WooCommerce
-  - hosting infrastructure
-  - REST APIs
-  - webhooks
-  - cron automation
-
-open_to:
-  - freelance projects
-  - full-stack opportunities
-  - automation & backend work
-  - interesting engineering problems
-```
-
----
-
-# 💻 GitHub Activity
-
-<div align="center">
+### Contribution skyline
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=priyanshu-shroti01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C7B7&icon_color=00C7B7&text_color=c9d1d9&hide_rank=true&hide=stars,contribs,issues&include_all_commits=true&custom_title=Priyanshu%20Shroti%27s%20GitHub%20Stats" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=priyanshu-shroti01&show_icons=true&theme=default&hide_border=true&bg_color=FFFFFF&title_color=087F75&icon_color=087F75&text_color=24292F&hide_rank=true&hide=stars,contribs,issues&include_all_commits=true&custom_title=Priyanshu%20Shroti%27s%20GitHub%20Stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=priyanshu-shroti01&show_icons=true&theme=default&hide_border=true&bg_color=FFFFFF&title_color=087F75&icon_color=087F75&text_color=24292F&hide_rank=true&hide=stars,contribs,issues&include_all_commits=true&custom_title=Priyanshu%20Shroti%27s%20GitHub%20Stats" alt="GitHub statistics" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshu-shroti01/priyanshu-shroti01/main/profile-3d-contrib/skyline-dark.svg">
+  <img src="https://raw.githubusercontent.com/priyanshu-shroti01/priyanshu-shroti01/main/profile-3d-contrib/skyline-light.svg" width="100%" alt="3D skyline of my GitHub contributions">
 </picture>
+
+### Contribution snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=priyanshu-shroti01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C7B7&text_color=c9d1d9" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=priyanshu-shroti01&layout=compact&theme=default&hide_border=true&bg_color=FFFFFF&title_color=087F75&text_color=24292F" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=priyanshu-shroti01&layout=compact&theme=default&hide_border=true&bg_color=FFFFFF&title_color=087F75&text_color=24292F" alt="Most used languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshu-shroti01/priyanshu-shroti01/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/priyanshu-shroti01/priyanshu-shroti01/output/github-snake.svg" width="100%" alt="A snake eating my GitHub contribution graph">
 </picture>
 
-</div>
+### Elsewhere
 
-<br/>
+- **Best Presentation Award**, Ideathon 2.1 (MSME, Govt. of India, with CIE GD Goenka University)
+- B.Tech. in Computer Science and Engineering, GD Goenka University, Gurugram (2022 to 2026)
+- Certifications: Introduction to OpenShift Applications (Red Hat); Principles of Management and Practical Cyber Security (NPTEL)
+- Ethical hacking intern, LearnWik Solutions (December 2022 to February 2023)
 
-<div align="center">
+<p align="center"><img src="./assets/footer.svg" width="100%" alt="Building Shroti Host, and open to full-time full-stack, backend and applied AI engineering roles; freelance projects welcome"></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=priyanshu-shroti01&theme=tokyonight&hide_border=true&background=0D1117&ring=00C7B7&fire=00C7B7&currStreakLabel=00C7B7" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=priyanshu-shroti01&theme=default&hide_border=true&background=FFFFFF&ring=087F75&fire=087F75&currStreakLabel=087F75" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanshu-shroti01&theme=default&hide_border=true&background=FFFFFF&ring=087F75&fire=087F75&currStreakLabel=087F75" alt="GitHub contribution streak" />
-</picture>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshu-shroti01/priyanshu-shroti01/main/profile-3d-contrib/skyline-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshu-shroti01/priyanshu-shroti01/main/profile-3d-contrib/skyline-light.svg" />
-  <img src="https://raw.githubusercontent.com/priyanshu-shroti01/priyanshu-shroti01/main/profile-3d-contrib/skyline-light.svg" width="100%" alt="3D contribution skyline" />
-</picture>
-
-</div>
-
----
-
-# 🏆 Recognition & Certifications
-
-- 🥇 **Best Presentation Award** — Ideathon 2.1, MSME – Govt. of India / CIE GD Goenka University
-- 🔴 **Introduction to OpenShift Applications** — Red Hat
-- 📚 **Principles of Management** — NPTEL
-- 🔐 **Practical Cyber Security for Cyber Security Practitioners** — NPTEL
-
----
-
-# 🎓 Education
-
-**GD Goenka University, Gurugram**  
-B.Tech — Computer Science & Engineering · **CGPA: 7.98**  
-Sept 2022 – May 2026
-
-**RBSM Public School**  
-Class 12 — CBSE · 2022
-
-**Gold Field Public School**  
-Class 10 — CBSE · 2020
-
----
-
-# 💼 Experience
-
-### Ethical Hacking Intern
-**LearnWik Solutions Pvt. Ltd.** · Dec 2022 – Feb 2023
-
-Worked on vulnerability scanning, network analysis and security reporting under supervision.
-
----
-
-# 🤝 Let's Build Something Useful
-
-Whether it's a **SaaS product, automation workflow, backend system, hosting tool, API integration, or something that simply needs to work better**, I'm interested in solving practical engineering problems.
-
-<div align="center">
-
-### 📬 Get in touch
-
-<a href="mailto:priyanshushroti@gmail.com">
-  <img src="https://img.shields.io/badge/Email-priyanshushroti%40gmail.com-00C7B7?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/priyanshu-shroti">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="https://github.com/priyanshu-shroti01">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=priyanshu-shroti01&style=for-the-badge&label=PROFILE+VIEWS&color=00C7B7" />
-
-</div>
-
----
-
-<div align="center">
-
-### `Build • Automate • Deploy • Improve`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C7B7,100:0D1117&height=120&section=footer" width="100%" />
-
-</div>
+<p align="center"><a href="https://shrotihost.in/about/priyanshu-shroti">shrotihost.in</a> · <a href="https://www.linkedin.com/in/priyanshu-shroti">LinkedIn</a> · <a href="mailto:priyanshushroti@gmail.com">priyanshushroti@gmail.com</a></p>
